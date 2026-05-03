@@ -1,0 +1,18 @@
+--2026-05-03 02:15:14--  https://web.archive.org/web/20010414012005id_/http://www.arika.co.jp/prod/ex2p_index.html
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010410210347id_/http://www.arika.co.jp/prod/ex2p_index.html [following]
+--2026-05-03 02:15:15--  https://web.archive.org/web/20010410210347id_/http://www.arika.co.jp/prod/ex2p_index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 2529 (2.5K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus/.cache/wget/web.archive.org/web/20010414012005id_/http:/www.arika.co.jp/prod/ex2p_index.html’
+
+     0K ..                                                    100%  804M=0s
+
+2026-05-03 02:15:16 (804 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus/.cache/wget/web.archive.org/web/20010414012005id_/http:/www.arika.co.jp/prod/ex2p_index.html’ saved [2529/2529]
+
+FINISHED --2026-05-03 02:15:16--
+Total wall clock time: 1.8s
+Downloaded: 1 files, 2.5K in 0s (804 MB/s)

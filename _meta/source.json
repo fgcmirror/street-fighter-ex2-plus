@@ -1,0 +1,2109 @@
+{
+  "slug": "street-fighter-ex2-plus",
+  "title": "Street Fighter EX2 Plus",
+  "original_url": "http://www.arika.co.jp/prod/ex2p_index.html",
+  "original_host": "www.arika.co.jp",
+  "original_scope": "/prod/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20010414012005",
+  "primary_snapshot_url": "https://web.archive.org/web/20010414012005id_/http://www.arika.co.jp/prod/ex2p_index.html",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20010122031500",
+      "asset": "card/a01.html"
+    },
+    {
+      "ts": "20010104190500",
+      "asset": "card/a03.html"
+    },
+    {
+      "ts": "20010122032900",
+      "asset": "card/a04.html"
+    },
+    {
+      "ts": "20010418105614",
+      "asset": "card/a05.html"
+    },
+    {
+      "ts": "20010104192000",
+      "asset": "card/a07.html"
+    },
+    {
+      "ts": "20010122034100",
+      "asset": "card/a10.html"
+    },
+    {
+      "ts": "20010418111952",
+      "asset": "card/a11.html"
+    },
+    {
+      "ts": "20001001215743",
+      "asset": "card/clow_a07.jpg"
+    },
+    {
+      "ts": "20000229072221",
+      "asset": "card/clow_s_1.jpg"
+    },
+    {
+      "ts": "20010117011500",
+      "asset": "card/s1.html"
+    },
+    {
+      "ts": "20010110130900",
+      "asset": "card/s2.html"
+    },
+    {
+      "ts": "20010108063700",
+      "asset": "card/s4.html"
+    },
+    {
+      "ts": "20010304014346",
+      "asset": "commandex.html"
+    },
+    {
+      "ts": "20010608062021",
+      "asset": "eh_02.html"
+    },
+    {
+      "ts": "20010219210024",
+      "asset": "ex2_c_ba.html"
+    },
+    {
+      "ts": "19991013002628",
+      "asset": "ex2_c_bl.html"
+    },
+    {
+      "ts": "20010219210224",
+      "asset": "ex2_c_dd.html"
+    },
+    {
+      "ts": "20010219205510",
+      "asset": "ex2_c_gr.html"
+    },
+    {
+      "ts": "20010219210403",
+      "asset": "ex2_c_ho.html"
+    },
+    {
+      "ts": "20010219204857",
+      "asset": "ex2_c_sd.html"
+    },
+    {
+      "ts": "20001213070500",
+      "asset": "ex2_c_sk.html"
+    },
+    {
+      "ts": "20001213091000",
+      "asset": "ex2_c_za.html"
+    },
+    {
+      "ts": "20001213114400",
+      "asset": "ex2_ch02.html"
+    },
+    {
+      "ts": "19990424133931",
+      "asset": "ex2_ch04.html"
+    },
+    {
+      "ts": "20001213162500",
+      "asset": "ex2_ch06.html"
+    },
+    {
+      "ts": "20001213171300",
+      "asset": "ex2_ch07.html"
+    },
+    {
+      "ts": "20010305194917",
+      "asset": "ex2_ev01.html"
+    },
+    {
+      "ts": "20010305195625",
+      "asset": "ex2_ev03.html"
+    },
+    {
+      "ts": "20010302074010",
+      "asset": "ex2_ev04.html"
+    },
+    {
+      "ts": "19981202051704",
+      "asset": "ex2_sy04.html"
+    },
+    {
+      "ts": "20001213180800",
+      "asset": "ex2ex1.html"
+    },
+    {
+      "ts": "20001213190200",
+      "asset": "ex2ex1_1.html"
+    },
+    {
+      "ts": "19981205225540",
+      "asset": "ex2ex2.html"
+    },
+    {
+      "ts": "19981202172705",
+      "asset": "ex2ex3_0.html"
+    },
+    {
+      "ts": "19990224170631",
+      "asset": "ex2ex3_1.html"
+    },
+    {
+      "ts": "20001206153300",
+      "asset": "ex2index.html"
+    },
+    {
+      "ts": "20001206160900",
+      "asset": "ex2p_are.html"
+    },
+    {
+      "ts": "20001206171900",
+      "asset": "ex2p_blk.html"
+    },
+    {
+      "ts": "20001206190700",
+      "asset": "ex2p_dhl.html"
+    },
+    {
+      "ts": "20001206194000",
+      "asset": "ex2p_doc.html"
+    },
+    {
+      "ts": "20001206201400",
+      "asset": "ex2p_dru.html"
+    },
+    {
+      "ts": "20001206224000",
+      "asset": "ex2p_gai.html"
+    },
+    {
+      "ts": "20000109015302",
+      "asset": "ex2p_grd.html"
+    },
+    {
+      "ts": "20001206235400",
+      "asset": "ex2p_hkt.html"
+    },
+    {
+      "ts": "20001207003100",
+      "asset": "ex2p_jck.html"
+    },
+    {
+      "ts": "20001207021200",
+      "asset": "ex2p_nns.html"
+    },
+    {
+      "ts": "19991002040019",
+      "asset": "ex2p_pul.html"
+    },
+    {
+      "ts": "20001207035900",
+      "asset": "ex2p_ros.html"
+    },
+    {
+      "ts": "20001207061100",
+      "asset": "ex2p_sdg.html"
+    },
+    {
+      "ts": "20001213225300",
+      "asset": "ex2p_ska.html"
+    },
+    {
+      "ts": "20001213235200",
+      "asset": "ex2p_veg.html"
+    },
+    {
+      "ts": "20010505073028",
+      "asset": "fl_ch_ajax.html"
+    },
+    {
+      "ts": "20010505073508",
+      "asset": "fl_ch_all.html"
+    },
+    {
+      "ts": "20010505071033",
+      "asset": "fl_ch_cle.html"
+    },
+    {
+      "ts": "20010505071525",
+      "asset": "fl_ch_exo.html"
+    },
+    {
+      "ts": "20010304130408",
+      "asset": "fl_ch_geo.html"
+    },
+    {
+      "ts": "20010505072102",
+      "asset": "fl_ch_jan.html"
+    },
+    {
+      "ts": "20010505072759",
+      "asset": "fl_ch_jig.html"
+    },
+    {
+      "ts": "20010505073835",
+      "asset": "fl_ch_ses.html"
+    },
+    {
+      "ts": "20010505071528",
+      "asset": "fl_ch_tet.html"
+    },
+    {
+      "ts": "20010429095518",
+      "asset": "fl_chara.html"
+    },
+    {
+      "ts": "20010505070447",
+      "asset": "fl_ex10.html"
+    },
+    {
+      "ts": "20010505071013",
+      "asset": "fl_ex12.html"
+    },
+    {
+      "ts": "20010302180649",
+      "asset": "fl_ex1_0.html"
+    },
+    {
+      "ts": "20010306215723",
+      "asset": "fl_ex1_1.html"
+    },
+    {
+      "ts": "20010309185947",
+      "asset": "fl_ex1_2.html"
+    },
+    {
+      "ts": "20010430055351",
+      "asset": "fl_ex1_3.html"
+    },
+    {
+      "ts": "20010309190641",
+      "asset": "fl_ex1_5.html"
+    },
+    {
+      "ts": "20010430055939",
+      "asset": "fl_ex1_6.html"
+    },
+    {
+      "ts": "20010430053145",
+      "asset": "fl_ex1_9.html"
+    },
+    {
+      "ts": "20001207083900",
+      "asset": "fl_ex2_0.html"
+    },
+    {
+      "ts": "20010302083954",
+      "asset": "fl_ex2_1.html"
+    },
+    {
+      "ts": "20010302090154",
+      "asset": "fl_ex2_2.html"
+    },
+    {
+      "ts": "20010114021400",
+      "asset": "fl_ex3_0.html"
+    },
+    {
+      "ts": "20010114023200",
+      "asset": "fl_ex3_1.html"
+    },
+    {
+      "ts": "20010505072112",
+      "asset": "fl_ex4_0.html"
+    },
+    {
+      "ts": "20010505072806",
+      "asset": "fl_ex6_0.html"
+    },
+    {
+      "ts": "20010505072556",
+      "asset": "fl_ex7_0.html"
+    },
+    {
+      "ts": "20010304125234",
+      "asset": "fl_ex8_0.html"
+    },
+    {
+      "ts": "20010304125806",
+      "asset": "fl_ex9_0.html"
+    },
+    {
+      "ts": "20010417160515",
+      "asset": "fl_index.html"
+    },
+    {
+      "ts": "20010506030007",
+      "asset": "fl_m123.html"
+    },
+    {
+      "ts": "20010505070715",
+      "asset": "fl_m13.html"
+    },
+    {
+      "ts": "20010302181427",
+      "asset": "fl_menu.html"
+    },
+    {
+      "ts": "20010417230143",
+      "asset": "fl_story.html"
+    },
+    {
+      "ts": "20010304125241",
+      "asset": "fl_sy01.html"
+    },
+    {
+      "ts": "20010505071912",
+      "asset": "fl_sy03.html"
+    },
+    {
+      "ts": "20010505072158",
+      "asset": "fl_sy04.html"
+    },
+    {
+      "ts": "20010505071947",
+      "asset": "fl_sy05.html"
+    },
+    {
+      "ts": "20010505073640",
+      "asset": "fl_sy07.html"
+    },
+    {
+      "ts": "20010429092957",
+      "asset": "fl_syste.html"
+    },
+    {
+      "ts": "20010416235634",
+      "asset": "gomen990702.html"
+    },
+    {
+      "ts": "20010417180539",
+      "asset": "index.html"
+    },
+    {
+      "ts": "20000919194606",
+      "asset": "main.html"
+    },
+    {
+      "ts": "20010113105900",
+      "asset": "main_ex.html"
+    },
+    {
+      "ts": "20010113105500",
+      "asset": "menu_ex.html"
+    },
+    {
+      "ts": "20010505071408",
+      "asset": "paren.html"
+    },
+    {
+      "ts": "20010505071402",
+      "asset": "pbeta.html"
+    },
+    {
+      "ts": "20010505071824",
+      "asset": "pbure.html"
+    },
+    {
+      "ts": "20010505072522",
+      "asset": "pcura.html"
+    },
+    {
+      "ts": "20010505072546",
+      "asset": "pcyun.html"
+    },
+    {
+      "ts": "20010505072700",
+      "asset": "pdara.html"
+    },
+    {
+      "ts": "20010304065138",
+      "asset": "pdha_r.html"
+    },
+    {
+      "ts": "20010505070920",
+      "asset": "pgaruda.html"
+    },
+    {
+      "ts": "20010505070557",
+      "asset": "pgouki.html"
+    },
+    {
+      "ts": "20010505071631",
+      "asset": "pguil.html"
+    },
+    {
+      "ts": "20010505071358",
+      "asset": "phokuto.html"
+    },
+    {
+      "ts": "20010505072141",
+      "asset": "pkai.html"
+    },
+    {
+      "ts": "20010106180000",
+      "asset": "pken.html"
+    },
+    {
+      "ts": "20010106185500",
+      "asset": "ppuru.html"
+    },
+    {
+      "ts": "20010505071907",
+      "asset": "pryu.html"
+    },
+    {
+      "ts": "20010304070251",
+      "asset": "psak.html"
+    },
+    {
+      "ts": "20010304070854",
+      "asset": "psak_r.html"
+    },
+    {
+      "ts": "20001214135400",
+      "asset": "pseacret.html"
+    },
+    {
+      "ts": "20010108065600",
+      "asset": "psuka.html"
+    },
+    {
+      "ts": "20010505071536",
+      "asset": "pvega.html"
+    },
+    {
+      "ts": "20010505071417",
+      "asset": "pzang.html"
+    },
+    {
+      "ts": "20010104212200",
+      "asset": "scm_01.html"
+    },
+    {
+      "ts": "20010418084621",
+      "asset": "scm_02.html"
+    },
+    {
+      "ts": "20001214151000",
+      "asset": "scm_ex1.html"
+    },
+    {
+      "ts": "20001214162800",
+      "asset": "scm_index.html"
+    },
+    {
+      "ts": "20010104214900",
+      "asset": "sfex00.html"
+    },
+    {
+      "ts": "20010303040442",
+      "asset": "sfex01.html"
+    },
+    {
+      "ts": "20001214203800",
+      "asset": "sfex01_1.html"
+    },
+    {
+      "ts": "20010417162132",
+      "asset": "sfex03.html"
+    },
+    {
+      "ts": "20010417163120",
+      "asset": "sfex04.html"
+    },
+    {
+      "ts": "20010305194832",
+      "asset": "sfex06.html"
+    },
+    {
+      "ts": "20010305195650",
+      "asset": "sfex08.html"
+    },
+    {
+      "ts": "20010419090628",
+      "asset": "sfex09.html"
+    },
+    {
+      "ts": "20010305195811",
+      "asset": "sfex10.html"
+    },
+    {
+      "ts": "20001201195900",
+      "asset": "skr-eh_index.html"
+    },
+    {
+      "ts": "20001214222400",
+      "asset": "skr_01.html"
+    },
+    {
+      "ts": "20001215002400",
+      "asset": "skr_0102.html"
+    },
+    {
+      "ts": "20001215013000",
+      "asset": "skr_01po.html"
+    },
+    {
+      "ts": "20001215023200",
+      "asset": "skr_01tr.html"
+    },
+    {
+      "ts": "20001219032100",
+      "asset": "skr_02.html"
+    },
+    {
+      "ts": "20001219041500",
+      "asset": "skr_03.html"
+    },
+    {
+      "ts": "20001219051300",
+      "asset": "skr_04.html"
+    },
+    {
+      "ts": "19991230075903",
+      "asset": "skr_06.html"
+    },
+    {
+      "ts": "20001215034800",
+      "asset": "skr_index.html"
+    },
+    {
+      "ts": "20010301090412",
+      "asset": "tet_01.html"
+    },
+    {
+      "ts": "20010420002212",
+      "asset": "tet_02.html"
+    },
+    {
+      "ts": "20010411003510",
+      "asset": "tet_03.html"
+    },
+    {
+      "ts": "20010420002201",
+      "asset": "tet_04.html"
+    },
+    {
+      "ts": "20010411003504",
+      "asset": "tet_05.html"
+    },
+    {
+      "ts": "20010302073628",
+      "asset": "tet_06.html"
+    },
+    {
+      "ts": "20010302074809",
+      "asset": "tet_07.html"
+    },
+    {
+      "ts": "20010420003239",
+      "asset": "tet_08.html"
+    },
+    {
+      "ts": "20010419235217",
+      "asset": "tet_09.html"
+    },
+    {
+      "ts": "20010419235438",
+      "asset": "tet_10.html"
+    },
+    {
+      "ts": "20010215020303",
+      "asset": "tet_ev02.html"
+    },
+    {
+      "ts": "20010417193645",
+      "asset": "tet_ev30.html"
+    },
+    {
+      "ts": "20001201210200",
+      "asset": "tet_ev31.html"
+    },
+    {
+      "ts": "20010420201920",
+      "asset": "tet_ev33.html"
+    },
+    {
+      "ts": "20010411002522",
+      "asset": "tetindex.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "dep/index.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_01.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_02.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_04.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_05.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_06.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_07.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_09.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_11.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_12.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_13.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_14.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_15.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_s1.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_s2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_s3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/clow_s4.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/eh_02_07.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/eh_ind04.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/eh_logo.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/empty.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_ba1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_ba3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_ba4.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_bl1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_bl2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_ho4.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_sd1.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_sk2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_sk3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_za1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_za2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_c_za3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_dhal.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ev41.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_garu.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_guil.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ind1.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ind2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ind3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ind4.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ind5.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_ind6.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_jack.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_kair.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_dd.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_dh.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_ga.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_ka.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_na.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_sg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_sk.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_n_za.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_nana.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_shge.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_skul.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2_zang.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ch120.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev01_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev01_4.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev01_6.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev01_7.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev01_8.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev03_1.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev03_2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ev03_3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex1_0.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex1_1.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex1_2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex1_3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex1_4.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex2_1.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex2_2.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ex2_3.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2g1120.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2g1120.mov"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2g1120m.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2gb01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2gb02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2gb04.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2gb_na.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2hkt.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2hkt_m.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2logo2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2logo_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_are.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_are.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_are01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_are02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_blk.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_blk.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_blk02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dhl.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dhl.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dhl01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dhl02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_doc02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dru.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dru.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dru01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_dru02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_gai.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_gai01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_gai02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_grd.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_grd01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_grd02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_hkt.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_hkt01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_hkt02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_jck.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_jck01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_jck02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_pul01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_pul02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ros.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ros01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ros02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_sdg01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_sdg02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ska.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ska.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ska01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_ska02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_veg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_veg.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_veg01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2p_veg02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2plogo0.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ryu.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex2ryu_m.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ex_alogo.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/exa_dhal.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/exa_saku.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_ajax1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_alle1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_bg1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_clem1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_exod1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_geor1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_jani1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_jigj1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_slogo.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_sy1_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_tets1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flbg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_02.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_03.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_04.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_05.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_06.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_07.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_11.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex1_17.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_20.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_21.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_22.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_23.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_25.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_26.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex2_27.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex3_01.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex3_02.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex3_03.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/flex3_04.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/green.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/hokutobg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/k.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/kb.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/p.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/paple.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/pb.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/prod_b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/prod_bu.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/red.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/sakurabg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_02_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_02_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_02_3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_bg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_logo.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_n.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/scm_s.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_0102_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_0102_3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_0102_4.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_0102_5.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_0102_6.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_0102_7.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01_3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01_4.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01_5.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01_6.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01po_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01po_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01tr_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01tr_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01tr_3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_01tr_4.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_02_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_02_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_02_3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_03_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_04_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_bg.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_logos.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/skr_mark.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/smc_logos.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet01_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet03_01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet04_01.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet04_02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_blue.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_cyan.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev21.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev22.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev23.jpg"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev33.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev34.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev35.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev36.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev37.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev38.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev39.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_grn.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_grs.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i011.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i02.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i021.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i022.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i031.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i05.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i051.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i06.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i061.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i062.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i082.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i09.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i091.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i10.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i101.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i102.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i103.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i11.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i111.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i112.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i12.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i121.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i122.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i123.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i131.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i132.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i14.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i141.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i142.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i143.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i15.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i151.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i152.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i16.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i161.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i162.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i171.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i172.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i18.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i181.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_i182.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_irs1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_irs2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_pap.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_red.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ur1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ur3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_zen.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tetrlogo.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_1b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_2.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_2b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_3.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_3b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_4.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_4b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_6.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_6b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_7b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_8.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_8b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/ya_9b.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/fl_sy5_1.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev3f.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev3g.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev3h.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev3i.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "gif/tet_ev3j.gif"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "map/index.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "menu.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "new/index.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "plan/index.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "prod/index.html"
+    },
+    {
+      "ts": "20010414012005",
+      "asset": "web/index.html"
+    }
+  ],
+  "missing_assets": [
+    "Image4.gif",
+    "card/a02.html",
+    "card/a06.html",
+    "card/a08.html",
+    "card/a09.html",
+    "card/a12.html",
+    "card/a13.html",
+    "card/a14.html",
+    "card/a15.html",
+    "card/clow_a01.jpg",
+    "card/clow_a03.jpg",
+    "card/clow_a04.jpg",
+    "card/clow_a05.jpg",
+    "card/clow_a10.jpg",
+    "card/clow_a11.jpg",
+    "card/clow_s_2.jpg",
+    "card/clow_s_4.jpg",
+    "card/s3.html",
+    "eh_01.html",
+    "ex2_c_ch.html",
+    "ex2_c_cj.html",
+    "ex2_c_dh.html",
+    "ex2_c_gu.html",
+    "ex2_c_ha.html",
+    "ex2_c_ka.html",
+    "ex2_c_ke.html",
+    "ex2_c_na.html",
+    "ex2_c_ry.html",
+    "ex2_c_sh.html",
+    "ex2_ch01.html",
+    "ex2_ch03.html",
+    "ex2_ch05.html",
+    "ex2_ev02.html",
+    "ex2_sy01.html",
+    "ex2_sy02.html",
+    "ex2_sy03.html",
+    "ex2ex3.html",
+    "ex2p_bal.html",
+    "ex2p_chu.html",
+    "ex2p_ken.html",
+    "ex2p_kir.html",
+    "ex2p_ryu.html",
+    "ex2p_sag.html",
+    "ex2p_sha.html",
+    "ex2p_zng.html",
+    "ex3_index.html",
+    "fl_ch_bla.html",
+    "fl_ch_cap.html",
+    "fl_ch_fen.html",
+    "fl_ch_hon.html",
+    "fl_ch_lan.html",
+    "fl_ch_sha.html",
+    "fl_ex1_4.html",
+    "fl_ex1_7.html",
+    "fl_ex1_8.html",
+    "fl_ex2_3.html",
+    "fl_extra.html",
+    "fl_m12.html",
+    "fl_m23.html",
+    "fl_main.html",
+    "fl_sy02.html",
+    "fl_sy06.html",
+    "fl_sy08.html",
+    "pbhokuto.html",
+    "pdha.html",
+    "pdoku.html",
+    "pganma.html",
+    "psryu.html",
+    "sfex05.html",
+    "sfex07.html",
+    "skr_0101.html",
+    "skr_05.html",
+    "tet_ev04.html",
+    "tet_ev32.html",
+    "board/index.html",
+    "gif/cyan.gif",
+    "gif/eh_02_01.jpg",
+    "gif/eh_02_02.jpg",
+    "gif/eh_02_04.jpg",
+    "gif/eh_02_05.jpg",
+    "gif/eh_02_06.jpg",
+    "gif/eh_02_08.jpg",
+    "gif/eh_02_09.jpg",
+    "gif/eh_ind01.jpg",
+    "gif/eh_ind02.jpg",
+    "gif/eh_ind03.jpg",
+    "gif/ex2_c_gr1.jpg",
+    "gif/ex2_c_ho1.gif",
+    "gif/ex2_c_ho2.jpg",
+    "gif/ex2_c_ho3.jpg",
+    "gif/ex2_dark.gif",
+    "gif/ex2_n_gu.gif",
+    "gif/ex2_n_ja.gif",
+    "gif/ex2ch120.mov",
+    "gif/ex2ch120m.gif",
+    "gif/ex2ev01_2.gif",
+    "gif/ex2hkt.mov",
+    "gif/ex2p_blk01.gif",
+    "gif/ex2p_doc.gif",
+    "gif/ex2p_doc.jpg",
+    "gif/ex2p_doc01.gif",
+    "gif/ex2p_gai.gif",
+    "gif/ex2p_grd.gif",
+    "gif/ex2p_hkt.gif",
+    "gif/ex2p_jck.jpg",
+    "gif/ex2p_nns.gif",
+    "gif/ex2p_nns.jpg",
+    "gif/ex2p_nns01.gif",
+    "gif/ex2p_nns02.gif",
+    "gif/ex2p_pul.gif",
+    "gif/ex2p_pul.jpg",
+    "gif/ex2p_ros.gif",
+    "gif/ex2p_sdg.gif",
+    "gif/ex2p_sdg.jpg",
+    "gif/ex2ryu.mov",
+    "gif/fl_bg2.gif",
+    "gif/fl_bg3.gif",
+    "gif/fl_menubg.gif",
+    "gif/fl_sess1.gif",
+    "gif/fl_sy7_1.gif",
+    "gif/flbgex07.gif",
+    "gif/flbgex08.gif",
+    "gif/flbgex09.gif",
+    "gif/flbgex10.gif",
+    "gif/flex10_01.gif",
+    "gif/flex10_01.jpg",
+    "gif/flex10_02.gif",
+    "gif/flex10_02.jpg",
+    "gif/flex10_03.gif",
+    "gif/flex10_03.jpg",
+    "gif/flex10_04.gif",
+    "gif/flex10_04.jpg",
+    "gif/flex10_05.gif",
+    "gif/flex10_05.jpg",
+    "gif/flex1_00.gif",
+    "gif/flex1_12.jpg",
+    "gif/flex1_13.jpg",
+    "gif/flex1_14.jpg",
+    "gif/flex1_15.jpg",
+    "gif/flex1_16.jpg",
+    "gif/flex1_18.jpg",
+    "gif/flex1_19.jpg",
+    "gif/flex1_20.jpg",
+    "gif/flex1_21.jpg",
+    "gif/flex1_22.jpg",
+    "gif/flex1_23.jpg",
+    "gif/flex1_24.jpg",
+    "gif/flex1_25.jpg",
+    "gif/flex1_26.jpg",
+    "gif/flex1_27.jpg",
+    "gif/flex1_28.jpg",
+    "gif/flex1_29.jpg",
+    "gif/flex1_34.jpg",
+    "gif/flex1_35.jpg",
+    "gif/flex1_36.jpg",
+    "gif/flex2_00.gif",
+    "gif/flex2_10.gif",
+    "gif/flex2_11.jpg",
+    "gif/flex2_12.jpg",
+    "gif/flex2_13.jpg",
+    "gif/flex2_14.jpg",
+    "gif/flex2_15.jpg",
+    "gif/flex2_16.jpg",
+    "gif/flex2_17.jpg",
+    "gif/flex2_18.jpg",
+    "gif/flex2_19.jpg",
+    "gif/flex3_00.gif",
+    "gif/flex3_05.jpg",
+    "gif/flex4_01.gif",
+    "gif/flex4_02.gif",
+    "gif/flex6_01.gif",
+    "gif/flex6_01.jpg",
+    "gif/flex6_02.gif",
+    "gif/flex6_02.jpg",
+    "gif/flex6_03.gif",
+    "gif/flex6_03.jpg",
+    "gif/flex6_04.gif",
+    "gif/flex6_04.jpg",
+    "gif/flex6_05.gif",
+    "gif/flex6_05.jpg",
+    "gif/flex7_01.gif",
+    "gif/flex7_01.jpg",
+    "gif/flex7_02.gif",
+    "gif/flex7_02.jpg",
+    "gif/flex7_03.gif",
+    "gif/flex7_03.jpg",
+    "gif/flex7_04.gif",
+    "gif/flex7_04.jpg",
+    "gif/flex7_05.gif",
+    "gif/flex7_05.jpg",
+    "gif/flex7_06.gif",
+    "gif/flex7_06.jpg",
+    "gif/flex7_07.gif",
+    "gif/flex7_07.jpg",
+    "gif/flex8_01.gif",
+    "gif/flex8_01.jpg",
+    "gif/flex8_02.gif",
+    "gif/flex8_02.jpg",
+    "gif/flex8_03.gif",
+    "gif/flex8_03.jpg",
+    "gif/flex8_04.gif",
+    "gif/flex8_04.jpg",
+    "gif/flex8_05.gif",
+    "gif/flex8_05.jpg",
+    "gif/flex9_01.gif",
+    "gif/flex9_01.jpg",
+    "gif/flex9_02.gif",
+    "gif/flex9_02.jpg",
+    "gif/flex9_03.gif",
+    "gif/flex9_03.jpg",
+    "gif/flex9_04.gif",
+    "gif/flex9_04.jpg",
+    "gif/flex9_05.gif",
+    "gif/flex9_05.jpg",
+    "gif/flex9_06.gif",
+    "gif/flex9_06.jpg",
+    "gif/flex9_07.gif",
+    "gif/flex9_07.jpg",
+    "gif/flex9_08.gif",
+    "gif/flex9_08.jpg",
+    "gif/orange.gif",
+    "gif/skr_logo.gif",
+    "gif/tet03_02.gif",
+    "gif/tet03_03.gif",
+    "gif/tet03_04.gif",
+    "gif/tet03_05.gif",
+    "gif/tet03_06.gif",
+    "gif/tet03_07.gif",
+    "gif/tet_ev30.gif",
+    "gif/tet_ev31.gif",
+    "gif/tet_ev32.gif",
+    "gif/tet_i01.gif",
+    "gif/tet_i03.gif",
+    "gif/tet_i04.gif",
+    "gif/tet_i041.gif",
+    "gif/tet_i042.gif",
+    "gif/tet_i043.gif",
+    "gif/tet_i07.gif",
+    "gif/tet_i071.gif",
+    "gif/tet_i072.gif",
+    "gif/tet_i08.gif",
+    "gif/tet_i081.gif",
+    "gif/tet_i13.gif",
+    "gif/tet_i17.gif",
+    "gif/tet_i173.gif",
+    "gif/tet_i183.gif",
+    "gif/tet_org.gif",
+    "gif/tet_ur2.gif",
+    "gif/tet_yew.gif",
+    "gif/fl_sy3_1.gif",
+    "gif/fl_sy3_2.gif",
+    "gif/fl_sy4_1.gif",
+    "gif/fl_sy4_2.gif",
+    "gif/fl_sy4_3.gif",
+    "gif/fl_sy7_2.gif"
+  ],
+  "captured_at": "2026-05-03T00:15:16.119371Z",
+  "tool": "wget",
+  "notes": ""
+}
